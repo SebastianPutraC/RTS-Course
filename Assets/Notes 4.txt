@@ -1,0 +1,6 @@
+4.6 :
+- Make a new layer (Supplies) for Minerals so it become an interactableLayers on the player input. 
+Make sure that the WorldBounds and TransparentFX not collided with Supplies (just like the other layers)
+- interactableLayers | floorLayers on the playerInput handleLeftClick(and right click) means that its 
+combined to be checked (Units, Building, Supplies AND Floor)
+- InteractableLayers also includes Units and Buildings but most importantly supplies

@@ -11,7 +11,7 @@ namespace GameDevTV.RTS.Units
     {
         //[SerializeField] private Transform target;
 
-        private BehaviorGraphAgent graphAgent;
+        protected BehaviorGraphAgent graphAgent;
 
         public float AgentRadius
         {

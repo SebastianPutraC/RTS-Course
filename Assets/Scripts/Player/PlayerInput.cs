@@ -18,6 +18,7 @@ namespace GameDevTV.RTS.Player
         [SerializeField] private Camera camera;
         [SerializeField] private CameraConfig cameraConfig;
         [SerializeField] private LayerMask selectableUnitsLayers;
+        [SerializeField] private LayerMask interactableLayers;
         [SerializeField] private LayerMask floorLayers;
         [SerializeField] private RectTransform selectionBox;
 
@@ -199,7 +200,8 @@ namespace GameDevTV.RTS.Player
             Ray cameraRay = camera.ScreenPointToRay(Mouse.current.position.ReadValue());
 
             if (Mouse.current.rightButton.wasReleasedThisFrame
-                && Physics.Raycast(cameraRay, out RaycastHit hit, float.MaxValue, floorLayers))
+                && Physics.Raycast(cameraRay, out RaycastHit hit, float.MaxValue,
+                interactableLayers | floorLayers))
             {
                 List<AbstractUnit> abstractUnits = new(selectedUnits.Count);
                 foreach(ISelectable selectable in selectedUnits)
@@ -247,7 +249,8 @@ namespace GameDevTV.RTS.Player
             //Used when choosing action from the UI and clicking on the floor(For now prob) to tell where to do that action 
             else if (activeAction != null
                 && !EventSystem.current.IsPointerOverGameObject() //Prevent from Unit to move where the mouse is when on the UI when selecting an action
-                && Physics.Raycast(cameraRay, out hit, float.MaxValue, floorLayers))
+                && Physics.Raycast(cameraRay, out hit, float.MaxValue, 
+                interactableLayers | floorLayers))
             {
                 ActivateAction(hit);
             }
@@ -263,7 +266,11 @@ namespace GameDevTV.RTS.Player
             for (int i = 0; i < abstractCommandables.Count; i++)
             {
                 CommandContext context = new(abstractCommandables[i], hit, i);
-                activeAction.Handle(context);
+
+                if (activeAction.CanHandle(context))
+                {
+                    activeAction.Handle(context);
+                }
             }
 
             activeAction = null;
