@@ -159,6 +159,7 @@ MonoBehaviour:
   <MaxHealth>k__BackingField: 0
   <AvailableCommands>k__BackingField:
   - {fileID: 11400000, guid: 14236257828ecfb4ca497e3d89b6eaa0, type: 2}
+  - {fileID: 11400000, guid: 5bcd346d1b0d626439ee51477b5f0d5d, type: 2}
   decalProjector: {fileID: 721550829952498895}
   UnitSO: {fileID: 11400000, guid: 94d3148884d06da40ac79964d5643c94, type: 2}
 --- !u!136 &2156383971267742592
@@ -196,16 +197,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f0038c16c34866b4f9e25c9c0dc0f7e6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.BehaviorGraphAgent
-  m_Graph: {fileID: 8182571587289795808, guid: b0b8112e892857e4fabc1281a8c1b474, type: 2}
+  m_Graph: {fileID: -5636164887423173277, guid: b0b8112e892857e4fabc1281a8c1b474, type: 2}
   m_BlackboardVariableOverridesList:
-  - rid: 8671248025110708288
-  m_OriginalGraph: {fileID: 0}
+  - rid: 8671248068911038626
+  m_OriginalGraph: {fileID: -5636164887423173277, guid: b0b8112e892857e4fabc1281a8c1b474, type: 2}
   m_IsInitialised: 0
   m_IsStarted: 0
   references:
     version: 2
     RefIds:
-    - rid: 8671248025110708288
+    - rid: 8671248068911038626
       type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
