@@ -74,7 +74,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 50394d73329c1d34cafd31eedd93be9c, type: 2}
   - {fileID: 11400000, guid: 598eeb403229d7d48be2d0303b77ef30, type: 2}
   decalProjector: {fileID: 5201849787561069367}
-  UnitSO: {fileID: 11400000, guid: da584a7f87e960543a861fcc4799ceb4, type: 2}
+  <UnitSO>k__BackingField: {fileID: 11400000, guid: da584a7f87e960543a861fcc4799ceb4, type: 2}
   <CurrentQueueStartTime>k__BackingField: 0
   <BuildingUnit>k__BackingField: {fileID: 0}
 --- !u!1 &7029265564666487369

@@ -162,7 +162,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5bcd346d1b0d626439ee51477b5f0d5d, type: 2}
   - {fileID: 11400000, guid: 01e0eaeabb1effc48811d782e1b58680, type: 2}
   decalProjector: {fileID: 721550829952498895}
-  UnitSO: {fileID: 11400000, guid: 94d3148884d06da40ac79964d5643c94, type: 2}
+  <UnitSO>k__BackingField: {fileID: 11400000, guid: 94d3148884d06da40ac79964d5643c94, type: 2}
 --- !u!136 &2156383971267742592
 CapsuleCollider:
   m_ObjectHideFlags: 0

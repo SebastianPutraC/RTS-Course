@@ -4,3 +4,9 @@ Make sure that the WorldBounds and TransparentFX not collided with Supplies (jus
 - interactableLayers | floorLayers on the playerInput handleLeftClick(and right click) means that its 
 combined to be checked (Units, Building, Supplies AND Floor)
 - InteractableLayers also includes Units and Buildings but most importantly supplies
+4.7 :
+- Previously on 4.6, add a new category for adding a new action called Action/Units. For now it is used when
+referencing UnitCommand for its enum state
+- Recheck how the GatherSuppliesAction works
+- Check how the fix for the MoveToTargetGameObjectAction works by adding agent.PathPending. This should be used 
+in every movement type action to prevent early Status.Success when the agent is still running calculation
